@@ -1,7 +1,7 @@
 ---
 name: avto-company-standards-editor
 description: "Преврати согласованную практику в однозначный порядок действий для разных отделов."
-license: "AutoStudio.io | AS45-FF133699C81A68AE4D8E | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-FF133699C81A68AE4D8E | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Редактор стандартов компании
 Преврати согласованную практику в однозначный порядок действий для разных отделов.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-FF133699C81A68AE4D8E | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-FF133699C81A68AE4D8E · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.

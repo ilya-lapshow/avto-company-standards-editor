@@ -1,7 +1,7 @@
 {
   "id": "AS45-FF133699C81A68AE4D8E",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Редактор стандартов компании",
   "agent": "avto-company-standards-editor",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "b6758b7c9fd462e6f39607c3cd49e0a7ef28078d0c1d5b8e83f6a0b9db09d212"
+  "licensee": "public",
+  "terms_sha256": "c82b80acb2b8a3ece29b6dd9c9d17c2a4629fd8772d0c0d4095e3d5e52aa8b2a",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
